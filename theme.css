@@ -1,0 +1,28 @@
+body{
+    margin: 0px;
+}
+nav.bar ul{
+    list-style-type: none;
+    background-color: hsl(145, 91%, 79%);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden
+}
+.navbar a{
+    background-color: ivory;
+}
+h1{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+h1{color-scheme: inherit;}
+h1{background-color: rgb(0, 219, 226);}
+h1{image-resolution: inherit;}
+h1{border: 8px solid rgb(255, 244, 150);}
+h1{margin-bottom: 0cqh;}
+h1{color: rgb(255, 253, 250);}
+h1{margin-top: 0cqh;}
+
+main {
+    text-align: center;
+}
+.navbar li{
+    float :left;
+}
